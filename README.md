@@ -1,215 +1,132 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:1c2541,100:3a506b&height=220&section=header&text=Muhammad%20Saad%20Ahmed&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Aerospace%20Engineering%20%7C%20AI%20%7C%20Data%20Engineering&descSize=16&descColor=5BC0BE&descAlignY=60" width="100%" alt="Muhammad Saad Ahmed — Aerospace, AI and Data Engineering" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:1c2541,100:3a506b&height=220&section=header&text=Muhammad%20Saad%20Ahmed&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20%7C%20AI%20%7C%20Data%20Engineering%20%7C%20Aerospace%20Engineering&descSize=15&descColor=5BC0BE&descAlignY=60" width="100%" alt="Muhammad Saad Ahmed — Python, AI, Data Engineering and Aerospace Engineering" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=5BC0BE&center=true&vCenter=true&width=850&height=45&lines=Aspiring+Aerospace+Engineer;Python+%7C+SQL+%7C+AWS+%7C+Kafka+%7C+Airflow;Building+AI+tools+for+real-world+problems;Learning+by+building%2C+testing%2C+and+improving" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=5BC0BE&center=true&vCenter=true&width=850&height=45&lines=Aspiring+Aerospace+Engineer;Python+%7C+SQL+%7C+AWS+%7C+Kafka+%7C+Airflow;Building+AI-powered+tools+for+real-world+problems;Learning+through+research%2C+engineering%2C+and+experimentation" alt="Animated introduction" />
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/muhammed-saad-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/m-saad-ahmed?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
-<img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20Pakistan-D4AF37?style=for-the-badge" alt="Based in Karachi, Pakistan" />
-<img src="https://img.shields.io/github/followers/m-saad-ahmed?style=for-the-badge&logo=github&label=Followers&color=3a506b" alt="GitHub followers" />
+<a href="https://www.linkedin.com/in/muhammed-saad-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/muhammed-saad-ahmed?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
+<img src="https://img.shields.io/badge/Karachi-Pakistan-D4AF37?style=for-the-badge" alt="Karachi, Pakistan" />
 
 </div>
 
 ---
 
-## Profile
+## Professional Profile
 
-I am a student from **Karachi, Pakistan**, with an academic background in Intermediate Pre-Engineering and a strong interest in aerospace, computer science, and applied technology.
+I am **Muhammad Saad Ahmed**, a Karachi-based aspiring engineer with an academic background in **Intermediate Pre-Engineering** and a strong interest in aerospace engineering, artificial intelligence, software development, and data engineering.
 
-I learn by building projects, experimenting with tools, and applying concepts to practical problems. Alongside my formal education, I have developed skills in **Python, SQL, data processing, cloud technologies, and data engineering**.
+I learn through building practical projects, testing ideas, and applying technical concepts to real-world problems. My experience and independent work span Python development, data processing, cloud technologies, AI-powered applications, and data pipeline concepts.
 
-My long-term goal is to pursue a **Bachelor's degree in Aerospace Engineering** and explore the engineering principles behind aircraft, flight mechanics, propulsion, and aviation systems. I am also developing my understanding of artificial intelligence, data science, and cybersecurity.
+My long-term academic goal is to pursue a **Bachelor's degree in Aerospace Engineering**, while continuing to develop a strong foundation in computing, mathematics, physics, and applied engineering.
 
-I believe in continuous learning, practical experimentation, and using technology to build useful solutions.
+## Core Competencies
 
-## At a Glance
-
-| Area | Details |
+| Area | Skills and Technologies |
 |:--|:--|
-| Education | Intermediate, Pre-Engineering (2024–2026) |
-| Location | Karachi, Pakistan |
-| Primary language | Python |
-| Data technologies | SQL, Pandas, NumPy |
-| Cloud and data infrastructure | AWS, Amazon S3, Apache Kafka, Apache Airflow, Snowflake |
-| Application development | Streamlit |
-| Long-term ambition | Aerospace Engineering |
-| Interests | Aerodynamics, aircraft design, propulsion, AI, and data science |
-
-## Currently
-
-- **Learning:** Artificial intelligence, data science, cybersecurity fundamentals, and aerospace-related mathematics and physics.
-- **Building:** AI-powered educational tools and urban infrastructure intelligence prototypes.
-- **Improving:** English communication, software development practices, and hands-on engineering skills.
-- **Seeking:** Opportunities to learn from mentors and collaborate on meaningful projects.
-
-## Technical Skills
-
-<div align="center">
-
-**Programming and Data**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-
-<br/>
-
-**Cloud and Data Engineering**
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3" />
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
-
-<br/>
-
-**Tools and Application Prototyping**
-
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-
-</div>
-
-### Areas of Focus
-
-| Domain | Focus |
-|:--|:--|
-| Programming | Python, functions, object-oriented programming, automation |
-| Data engineering | ETL/ELT concepts, data transformation, pipelines, warehousing |
-| Cloud | AWS infrastructure and object storage with Amazon S3 |
-| Streaming and orchestration | Apache Kafka and Apache Airflow |
-| Databases | SQL, MySQL, SQLite, database connectivity |
+| Programming | Python, SQL |
 | Data analysis | Pandas, NumPy, Matplotlib |
-| Prototyping | Streamlit, Git, GitHub |
+| Data engineering | ETL pipelines, data transformation, data quality, database connectivity |
+| Cloud | AWS, Amazon S3, Amazon EC2 |
+| Streaming and orchestration | Apache Kafka, Apache Airflow |
+| Databases and warehousing | Microsoft SQL Server, SQLite, Snowflake |
+| AI and computer vision | YOLO, ONNX Runtime, multimodal evidence processing |
+| Application development | Streamlit, Plotly |
+| Development tools | Git, GitHub, Jupyter Notebook, pytest |
 
 ## Featured Projects
 
-### [Tadabbur AI](https://github.com/m-saad-ahmed/Tadabbur-AI)
+### 1. [KRYPTA — Karachi Risk & YOLO-driven Platform for Terrain Analysis](https://github.com/muhammed-saad-ahmed/krypta)
 
-**An AI-powered conceptual learning application**
+**AI-assisted urban hazard assessment and infrastructure intelligence**
 
-An educational project focused on helping students understand academic concepts through explanations, visual learning, and study workflows.
+<a href="https://krypta.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-Open_KRYPTA-2ea44f?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open KRYPTA live demo" /></a>
+<a href="https://github.com/muhammed-saad-ahmed/krypta"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="KRYPTA source code" /></a>
 
-- **Focus:** Accessible education and conceptual understanding.
-- **Technology:** Python and Streamlit-based application development.
+KRYPTA is an independent research prototype exploring how computer vision, public civic information, satellite context, and explainable risk scoring can support the assessment of urban infrastructure hazards in Karachi.
 
-### [Karachi Pulse — Urban Infrastructure Intelligence](https://github.com/m-saad-ahmed/Karachi-infrastructure-intelligence)
+- **Computer vision:** YOLO-based pothole detection with ONNX CPU inference.
+- **Geospatial analysis:** location clustering and satellite-based area checks using Sentinel-2.
+- **OSINT:** processing public civic-hazard reports in English and Urdu script.
+- **Evidence fusion:** combines evidence into an explainable 5×5 likelihood-impact risk matrix.
+- **Auditability:** SQLite storage with a hash-chained audit ledger.
+- **Engineering:** Python, Streamlit, ONNX, SQLite, geospatial tooling, and automated tests.
 
-**A prototype for urban hazard intelligence**
+*Research note: KRYPTA is an experimental prototype. Its pothole model has not been validated on Karachi roads, and its risk outputs are not intended for emergency or regulatory decisions.*
 
-A research-oriented project exploring how computer vision, geospatial analysis, and transparent risk scoring can support the identification and prioritization of urban infrastructure hazards.
+### 2. [Tadabbur AI](https://github.com/muhammed-saad-ahmed/Tadabbur-AI)
 
-- **Focus:** Civic technology and infrastructure safety.
-- **Technology:** Python, computer vision, geospatial analysis, and Streamlit.
+**Free AI-powered conceptual learning platform**
 
-### [Free Python Programming Course](https://github.com/m-saad-ahmed/Free-Python-Programming-Course)
+<a href="https://tadabbur-ai.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-Open_Tadabbur_AI-2ea44f?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Tadabbur AI" /></a>
+<a href="https://github.com/muhammed-saad-ahmed/Tadabbur-AI"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Tadabbur AI source code" /></a>
 
-**A free, hands-on programming learning resource**
+Tadabbur AI is a voluntary, zero-budget educational project designed to help students understand concepts through guided AI explanations and visual learning.
 
-An open learning project designed to make Python education more accessible to students. Topics include programming fundamentals, data structures, functions, object-oriented programming, NumPy, Pandas, and Matplotlib.
+- Supports Pakistan Boards, Cambridge O/A Levels, and SAT learning workflows.
+- Covers Physics, Chemistry, Biology, Mathematics, and Computer Science for board-level study.
+- Supports image and PDF-based questions.
+- Provides step-by-step explanations, mathematical graphs, and multilingual responses.
+- Built with Python, Streamlit, Groq API, Plotly, and NumPy.
 
-- **Focus:** Accessible programming education.
-- **Format:** Lessons, examples, and exercises.
+### 3. [Complete Python Programming Course](https://github.com/muhammed-saad-ahmed/Free-Python-Programming-Course)
 
-### Mini Data Warehouse
+**Free programming education initiative**
 
-**Data processing, storage, and visualization**
+A structured, open learning resource created to make Python education more accessible to students and beginners.
 
-A project exploring how structured data can be processed, stored in a database, and presented through an interactive dashboard.
+- Covers Python fundamentals, programming logic, functions, and object-oriented programming.
+- Includes practical examples, exercises, and solved problems.
+- Introduces NumPy, Pandas, and Matplotlib for numerical computing, data analysis, and visualization.
+- Designed and developed as a free educational resource.
 
-- **Focus:** Data preparation, database storage, and analytics.
-- **Technology:** Python, Pandas, SQLite, and Streamlit.
+## Technical Experience and Areas of Practice
 
-[Explore my GitHub repositories](https://github.com/m-saad-ahmed?tab=repositories)
+- Developing Python-based data extraction, transformation, and processing workflows.
+- Working with SQL databases and database connectivity.
+- Exploring cloud-based storage and infrastructure using AWS.
+- Learning event streaming and workflow orchestration with Apache Kafka and Apache Airflow.
+- Building interactive applications and dashboards with Streamlit.
+- Applying testing, debugging, documentation, and version control to software projects.
 
-### Cloud Data Engineering
+## Education
 
-**Exploring automated data workflows**
-
-Hands-on work with data extraction and transformation, cloud storage, streaming concepts, orchestration, and analytical data workflows.
-
-- **Focus:** Pipeline design and data infrastructure.
-- **Technologies explored:** AWS S3, Apache Kafka, Apache Airflow, SQL, and Snowflake.
-
-[Explore my GitHub repositories](https://github.com/m-saad-ahmed?tab=repositories)
-
-## Education and Training
-
-| Period | Institution | Program |
-|:--|:--|:--|
-| 2024–2026 | Adamjee Government Science College, Karachi | Intermediate, Pre-Engineering |
-| Completed | Saylani Mass IT Training | Technical training in programming, SQL, cloud, and data technologies |
-| Completed | Hamdard Public School, Karachi | Secondary education |
-
-## Learning Roadmap
-
-- [x] Build a foundation in Python programming.
-- [x] Practise SQL and relational database concepts.
-- [x] Explore data processing with Pandas and NumPy.
-- [x] Build and publish Python, AI, and data-oriented projects.
-- [ ] Deepen knowledge of artificial intelligence and data science.
-- [ ] Learn cybersecurity fundamentals.
-- [ ] Strengthen mathematics and physics for aerospace engineering.
-- [ ] Explore aerodynamics, propulsion, and flight mechanics.
-- [ ] Prepare for international Aerospace Engineering programs.
-
-## Character and Discipline
-
-- **Taekwondo:** Blue belt; Poomsae medal achievement.
-- **Boxing:** Three years of training.
-- **Sports:** Football, table tennis, and swimming.
-- **Personal values:** As a Hafiz of the Holy Quran, I value consistency, responsibility, and discipline.
-
-Outside technology, I enjoy science, physics, reading, and learning how complex systems work.
-
-
-## Engineering Philosophy
-
-I believe in learning through experimentation, building practical projects, and continuously improving my understanding of science and technology.
-
-| Principle | Approach |
+| Qualification | Details |
 |:--|:--|
-| **Learn** | Strengthen fundamentals in programming, mathematics, and science. |
-| **Build** | Turn ideas into practical applications and prototypes. |
-| **Improve** | Test, debug, document, and refine each project. |
-| **Contribute** | Explore technology that can make learning and everyday life better. |
+| Intermediate / HSC | Pre-Engineering — completed |
+| Technical learning | Programming, SQL, cloud, and data engineering technologies |
+| Academic direction | Bachelor's degree in Aerospace Engineering |
 
----
+## Interests
 
-## Current Focus
+- Aerospace engineering, aircraft systems, aerodynamics, and propulsion.
+- Physics, mathematics, and applied science.
+- Artificial intelligence and computer vision.
+- Data engineering, cloud infrastructure, and software development.
+- Building accessible educational and civic-technology tools.
 
-- Developing AI-powered educational tools.
-- Exploring computer vision and urban infrastructure intelligence.
-- Strengthening Python, SQL, and data engineering skills.
-- Preparing academically for future Aerospace Engineering studies.
+## Engineering Approach
 
-
-## Vision
-
-> To combine scientific curiosity, engineering principles, and modern technology to develop practical solutions while working toward a future in aerospace engineering.
-
-I believe meaningful progress comes from curiosity, disciplined learning, experimentation, and the willingness to solve difficult problems one step at a time.
+| Principle | How I apply it |
+|:--|:--|
+| Learn | Build strong foundations in science, mathematics, and computing. |
+| Build | Turn ideas into practical applications and research prototypes. |
+| Validate | Test assumptions, evaluate outputs, and document limitations. |
+| Improve | Refine code, architecture, usability, and reliability. |
+| Contribute | Share useful tools and learning resources with others. |
 
 ## Let's Connect
 
-I am eager to learn from experienced professionals, exchange ideas with fellow students, and collaborate on meaningful technology and engineering projects.
+I welcome opportunities to learn, collaborate, and contribute to meaningful projects in software, AI, data engineering, and aerospace-related technology.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/muhammed-saad-ahmed/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/m-saad-ahmed"><img src="https://img.shields.io/badge/Explore%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
+<a href="https://www.linkedin.com/in/muhammed-saad-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/muhammed-saad-ahmed"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br/><br/>
 
