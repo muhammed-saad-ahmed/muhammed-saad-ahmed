@@ -74,7 +74,25 @@ Tadabbur AI is a voluntary, zero-budget educational project designed to help stu
 - Provides step-by-step explanations, mathematical graphs, and multilingual responses.
 - Built with Python, Streamlit, Groq API, Plotly, and NumPy.
 
-### 3. [Complete Python Programming Course](https://github.com/muhammed-saad-ahmed/Free-Python-Programming-Course)
+### 3. [Karachi Air Intelligence](https://github.com/muhammed-saad-ahmed/Karachi-Air-Intelligence)
+
+**End-to-end air-quality data pipeline and interactive city-comparison dashboard**
+
+<a href="https://karachi-air-intelligence.streamlit.app/"><img src="https://img.shields.io/badge/Live_Dashboard-Open-42C6D5?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Karachi Air Intelligence dashboard" /></a>
+<a href="https://github.com/muhammed-saad-ahmed/Karachi-Air-Intelligence"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Karachi Air Intelligence source code" /></a>
+
+A data engineering and analytics project that studies modelled air-quality and weather patterns in **Karachi**, with comparisons against **Lahore and Islamabad**, using data from August 2022 onward.
+
+- **Data pipeline:** extracts, cleans, validates, and stores air-quality and weather data.
+- **Analytics:** explores PM2.5, PM10, US AQI, weather trends, and city-level comparisons.
+- **Dashboard:** interactive views for trends, weather, insights, data health, maps, and exports.
+- **Storage:** Parquet and CSV datasets, with optional BigQuery integration.
+- **Automation and quality:** scheduled GitHub Actions workflows and pytest coverage.
+- **Technology:** Python, pandas, Streamlit, Plotly, SQL, Parquet, BigQuery, GitHub Actions, and pytest.
+
+*Data note: the project uses modelled estimates on an approximately 45 km grid, not street-level sensor readings. Results are analytical and are not intended for health or regulatory decisions.*
+
+### 4. [Complete Python Programming Course](https://github.com/muhammed-saad-ahmed/Free-Python-Programming-Course)
 
 **Free programming education initiative**
 
