@@ -10,6 +10,7 @@
 
 <a href="https://www.linkedin.com/in/muhammed-saad-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/muhammed-saad-ahmed?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
+<a href="https://github.com/muhammed-saad-ahmed"><img src="https://img.shields.io/github/followers/muhammed-saad-ahmed?style=for-the-badge&logo=github&label=Followers&color=3a506b" alt="GitHub followers" /></a>
 <img src="https://img.shields.io/badge/Karachi-Pakistan-D4AF37?style=for-the-badge" alt="Karachi, Pakistan" />
 
 </div>
